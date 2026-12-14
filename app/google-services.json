@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "985301297330",
+    "project_id": "unidad4-ec6bb",
+    "storage_bucket": "unidad4-ec6bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985301297330:android:d258fa60a500a7039141ab",
+        "android_client_info": {
+          "package_name": "com.nat.app_unidad4"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_KkOdlnliOT963hzuEFQbFlAktjF0HoM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
